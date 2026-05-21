@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Explora Viajes</title>
+  <link rel="stylesheet" href="bootstrap.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div id="app">
+    <!-- encabezado -->
+    <header class="navbar no-print">
+      <div class="nav-inner container">
+        <img class="brand-logo" src="https://i.postimg.cc/BbSR9GrT/DISENO-WEB-ESTRUCTURA.png" alt="Explora Viajes">
+        <nav class="desktop-nav">
+          <a href="#inicio">Inicio</a>
+          <a href="#nosotros">Nosotros</a>
+          <a href="#servicios">Servicios</a>
+          <a href="#destinos">Destinos</a>
+          <a href="#paquetes">Paquetes</a>
+          <a href="#login">Iniciar sesión</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- inicio -->
+    <main id="inicio">
+      <section class="hero static-preview">
+        <div class="hero-slide active">
+          <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&q=80&w=2000"
+            alt="Destino principal">
+        </div>
+        <div class="hero-content">
+          <h1>Descubre tu <br>próxima aventura</h1>
+          <p>Viajes increíbles a los mejores destinos con la mejor atención y al mejor precio del mercado.</p>
+          <button class="hero-btn">¡Regístrate!</button>
+        </div>
+      </section>
+
+      <!-- buscador -->
+      <section class="sticky-search">
+        <form class="search-card">
+          <div class="form-group"><label>Destino</label>
+            <div class="input-icon"><select>
+                <option>¿A dónde quieres ir?</option>
+              </select></div>
+          </div>
+          <div class="form-group"><label>Fecha de salida</label>
+            <div class="input-icon"><input type="date"></div>
+          </div>
+          <div class="form-group"><label>Fecha de regreso</label>
+            <div class="input-icon"><input type="date"></div>
+          </div>
+          <div class="form-group"><label>Viajeros</label>
+            <div class="travelers-grid">
+              <div class="traveler-box"><span>Adultos</span><input type="number" value="1"></div>
+              <div class="traveler-box"><span>Niños</span><input type="number" value="0"></div>
+            </div>
+          </div>
+          <button class="search-button" type="button">Buscar</button>
+        </form>
+      </section>
+
+      <!-- tarjetas -->
+      <section id="destinos" class="container section-pad">
+        <div class="section-head">
+          <h2>Destinos populares</h2>
+        </div>
+        <div class="cards-grid four">
+          <article class="destination-card">
+            <div class="dest-img"><img
+                src="https://images.unsplash.com/photo-1552074284-5e88ef1aef18?auto=format&fit=crop&q=80&w=800"
+                alt="Cancún"></div>
+            <div class="dest-content">
+              <h4>Cancún</h4>
+              <p>Playa, sol y diversión</p><small>Desde</small><strong>$299 USD</strong>
+            </div>
+          </article>
+          <article class="destination-card">
+            <div class="dest-img"><img
+                src="https://images.unsplash.com/photo-1587595431973-160d0d94add1?auto=format&fit=crop&q=80&w=800"
+                alt="Machu Picchu"></div>
+            <div class="dest-content">
+              <h4>Machu Picchu</h4>
+              <p>Historia y aventura</p><small>Desde</small><strong>$499 USD</strong>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- servicios -->
+      <section id="servicios" class="services-section">
+        <div class="container">
+          <h2>Nuestros servicios</h2>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- funciones de la página -->
+  <script src="script.js" defer></script>
+</body>
+
+</html>
